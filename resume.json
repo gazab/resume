@@ -142,27 +142,170 @@
   ],
   "projects": [
     {
-      "name": "Miss Direction",
-      "description": "A mapping engine that misguides you",
-      "highlights": [
-        "Won award at AIHacks 2016",
-        "Built by all women team of newbie programmers",
-        "Using modern technologies such as GoogleMaps, Chrome Extension and Javascript"
-      ],
+      "name": "SVP Worldwide",
+      "description": "Ledande teknisk arkitekt, molnarkitekt samt fullstack-utvecklare i ett team som utvecklade en tjänst för att smarta uppkopplade symaskiner ska kunna synka och lagra filer, till exempel broderier, på en molntjänst. API-utveckling skedde i .NET Core och frontend-utveckling skedde med Vue.js och TypeScript. En kombination av tjänster hos Amazon Web Services användes för att drifta test- och produktionsmiljöer, övervakning, logghantering med mera. Automatiska regressionstester i form av API-tester i Postman samt Bitbucket Pipelines användes för att knyta samman allt.",
       "keywords": [
-        "GoogleMaps",
-        "Chrome Extension",
-        "Javascript"
+        ".NET Core",
+        "TypeScript",
+        "Docker",
+        "Vue.js",
+        "Redis",
+        "Java",
+        "Python",
+        "API-design",
+        "Agile",
+        "Scrum",
+        "Enhetstester",
+        "IoT",
+        "Git",
+        "Bitbucket Pipelines",
+        "Jira",
+        "Postman",
+        "AWS ECS",
+        "AWS ECR",
+        "AWS S3",
+        "AWS IAM",
+        "AWS CloudWatch",
+        "AWS ELB",
+        "AWS Lambda",
+        "AWS RDS",
+        "AWS CloudFront",
+        "AWS Secrets Manager"
       ],
-      "startDate": "2016-08-24",
-      "endDate": "2016-08-24",
-      "url": "http://missdirection.example.com",
+      "startDate": "2020",
       "roles": [
-        "Team lead",
-        "Designer"
+        "Systemutvecklare",
+        "Systemarkitekt",
+        "DevOps-arkitekt",
+        "Molnarkitekt"
+      ]
+    },
+    {
+      "name": "Domstolsverket",
+      "description": "Ledande teknisk arkitekt och fullstack-utvecklare i ett team som från första kodrad utvecklade den nya versionen av www.domstol.se och Sveriges Domstolars intranät. Deltog i allt från kravarbete till teknisk implementation på alla plan. Utveckling på backendsidan skedde med CMS-systemet EpiServer och kod skriven i C#. För frontend användes React-komponenter skrivna med TypeScript. Separata sidotjänster skrevs med hjälp av .NET Core. Tungt fokus lades på att arbeta agilt enligt scrum och DevOps-principer. Byggen, leveranser, server-uppsättning, releasenotes-mail, uppskapande av releaser i Jira med mera automatiserades. Automatisk end-to-end-regressionstestning infördes med hjälp av testramverket TestCafe. Miljöer och utvecklingsprocess övervakades med dashboards byggda i Grafana med data från Prometheus och Splunk.",
+      "keywords": [
+        ".NET",
+        ".NET Core",
+        "TypeScript",
+        "React.js",
+        "EPiServer CMS",
+        "API-design",
+        "ImageVault",
+        "Agile",
+        "Scrum",
+        "Enhetstester",
+        "Git",
+        "Azure DevOps",
+        "Octopus Deploy",
+        "Prometheus",
+        "Grafana",
+        "TestCafe",
+        "Jira",
+        "Splunk"
       ],
-      "entity": "Smoogle",
-      "type": "application"
+      "startDate": "2016",
+      "endDate": "2020",
+      "roles": [
+        "Systemutvecklare",
+        "Systemarkitekt",
+        "DevOps-arkitekt",
+        "Teamledare",
+        "Scrum Master"
+      ]
+    },
+    {
+      "name": "Linköpings Kommun",
+      "description": "Arbetade som systemarkitekt och huvudutvecklare från dag 1 av arbetet när Linköping Kommuns nya externa webbplats www.linkoping.se togs fram. Arbetet innehöll allt från kravarbete i form av workshops tillsammans med verksamheten, designskissade, framtagning av teknisk arkitektur till implementering av både frontend- och backendkod. Var även huvudansvarig för att tidigt sätta upp CI/CD-kedjor för att med ett knapptryck automatiskt kunna leverera nya versioner hela vägen till produktion, trots att en hel driftavdelning stretade emot.",
+      "keywords": [
+        ".NET",
+        "EPiServer CMS",
+        "ImageVault",
+        "JavaScript",
+        "Responsiv design",
+        "Agile",
+        "Scrum",
+        "Enhetstester",
+        "Git",
+        "TeamCity",
+        "Octopus Deploy",
+        "Azure App Service",
+        "Azure SQL"
+      ],
+      "startDate": "2013",
+      "endDate": "2016",
+      "roles": [
+        "Systemutvecklare",
+        "Systemarkitekt",
+        "DevOps-arkitekt"
+      ]
+    },
+    {
+      "name": "ClearChannel",
+      "description": "Vidareutveckling och uppsättning av CMS-system som ska användas för sidan citybikes.se som hanterar uthyrning av cyklar i Stockholm. Även utveckling av nya funktioner i en administrationswebb för hantering av användare, cykelkort och övervakning av stationer och cyklar.",
+      "keywords": [
+        "C#",
+        ".NET",
+        "SQL Server 2008",
+        "Android",
+        "iOS",
+        "Git",
+        "TeamCity",
+        "Octopus Deploy"
+      ],
+      "startDate": "2013",
+      "endDate": "2013",
+      "roles": [
+        "Systemutvecklare",
+        "Systemarkitekt"
+      ]
+    },
+    {
+      "name": "Norrköpings Kommun",
+      "description": "Understödde Norrköpings kommun med att utveckla en webbtjänst som kopplade ihop deras befintliga vårdsystem, SofiaOmfale, med den nationella TGP-tjänsten som begränsar tillgången på patientinformation. Webbtjänsten utvecklades i C#.NET enligt publika tjänstekontrakt publicerade av Inera.",
+      "keywords": [
+        "C#",
+        ".NET",
+        "WCF"
+      ],
+      "startDate": "2012",
+      "endDate": "2012",
+      "roles": [
+        "Systemutvecklare",
+        "Systemarkitekt"
+      ]
+    },
+    {
+      "name": "Totalförsvarets Forskningsinstitut",
+      "description": "Utvecklade Android- och webbaserade verktyg för att vid olika krisövningar snabbt och smidigt kunna samla in observatörsrapporter om händelser i övningen för att senare kunna exportera dessa till diverse analysverktyg. Bygger på ett open source-projekt för formulärhantering, Open Data Kit, och tillhörande verktyg.",
+      "keywords": [
+        "Android",
+        "Google Web Toolkit"
+      ],
+      "startDate": "2012",
+      "endDate": "2012",
+      "roles": [
+        "Systemutvecklare",
+        "Systemarkitekt"
+      ]
+    },
+    {
+      "name": "Tunstall",
+      "description": "Deltog i projekt för utveckling av en ny mobilapplikation för Android, till för att hjälpa hemtjänsten med besökshantering och vårdtagarinformation. På serversidan används webbtjänster skrivna i WCF/C# .NET som kommunicerar med appen genom REST-anrop och JSON-data.",
+      "keywords": [
+        "Android",
+        "C#",
+        ".NET",
+        "WCF",
+        "REST",
+        "JSON"
+      ],
+      "startDate": "2011",
+      "endDate": "2012",
+      "roles": [
+        "Systemutvecklare",
+        "Systemarkitekt",
+        "Designer"
+      ]
     }
   ],
   "meta": {
