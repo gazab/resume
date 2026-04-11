@@ -17,28 +17,51 @@
         "network": "GitHub",
         "username": "gazab",
         "url": "https://www.github.com/gazab"
-      },
-      {
-        "network": "BlueSky",
-        "username": "gazab.bsky.social",
-        "url": "https://bsky.app/profile/gazab.bsky.social"
       }
     ]
   },
   "work": [
     {
-      "name": "Pied Piper",
-      "location": "Palo Alto, CA",
-      "description": "Awesome compression company",
-      "position": "CEO/President",
-      "url": "http://piedpiper.example.com",
-      "startDate": "2013-12-01",
-      "endDate": "2014-12-01",
-      "summary": "Pied Piper is a multi-platform technology based on a proprietary universal compression algorithm that has consistently fielded high Weisman Scores™ that are not merely competitive, but approach the theoretical limit of lossless compression.",
+      "name": "Sveriges Radio",
+      "location": "Jönköping & Stockholm",
+      "position": "Utvecklare och arkitekt inom DevSecOps och Platform Engineering",
+      "url": "https://www.sverigesradio.se",
+      "startDate": "2021-08-16",
+      "summary": "Sveriges Radio är Sveriges public service-radiobolag som producerar och sänder radio- och poddinnehåll i hela landet."
+    },
+    {
+      "name": "Consid AB",
+      "location": "Linköping & Jönköping",
+      "description": "IT-konsultbolag",
+      "position": "Utvecklare och arkitekt",
+      "url": "https://www.consid.se",
+      "startDate": "2015-01-01",
+      "endDate": "2021-08-16",
+      "summary": "Consid är ett IT-konsultbolag som erbjuder tjänster inom systemutveckling, IT-infrastruktur och digital transformation"
+    },
+    {
+      "name": "HOW Solutions",
+      "location": "Linköping",
+      "description": "IT-konsultbolag",
+      "position": "Utvecklare och arkitekt",
+      "url": "https://www.mynewsdesk.com/se/consid-ab/pressreleases/consid-foervaervar-how-solutions-och-etablerar-sig-i-linkoeping-1123411",
+      "startDate": "2011-11-01",
+      "endDate": "2015-01-01",
+      "summary": "HOW Solutions var ett IT-konsultbolag som erbjöd tjänster inom systemutveckling och IT-infrastruktur. Företaget köptes upp av Consid 2015."
+    },
+    {
+      "name": "Sectra",
+      "location": "Linköping",
+      "description": "Medicinteknik",
+      "position": "Testare, utvecklare och innehållsansvarig",
+      "url": "https://www.sectra.se",
+      "startDate": "2008-01-01",
+      "endDate": "2011-01-01",
+      "summary": "Sectra är ett medicinteknikföretag som utvecklar system för bilddiagnostik, IT-säkerhet och kommunikation.",
       "highlights": [
-        "Build an algorithm for artist to detect if their music was violating copy right infringement laws",
-        "Successfully won Techcrunch Disrupt",
-        "Optimized an algorithm that holds the current world record for Weisman Scores"
+        "Extrajobb under studietiden",
+        "Bearbeting och import av CAD-ritningar av ortopediska implantat",
+        "Testning av Sectras mjukvara för att hantera dessa ritningar"
       ]
     }
   ],
@@ -47,7 +70,6 @@
       "institution": "Linköping Universitet",
       "url": "https://www.liu.se/",
       "area": "Datateknik",
-      "studyType": "Master",
       "startDate": "2005",
       "endDate": "2010"
     }
@@ -90,7 +112,7 @@
       ]
     },
     {
-      "name": "Compression",
+      "name": "Kubernetes",
       "level": "Master",
       "keywords": [
         "Mpeg",
