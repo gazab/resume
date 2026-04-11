@@ -1,6 +1,6 @@
 {
   "scripts": {
-    "render": "resumed render -o index.html"
+    "render": "resumed render -o dist/index.html"
   },
   "dependencies": {
     "jsonresume-theme-even": "^0.26.1",
