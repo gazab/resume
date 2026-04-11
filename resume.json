@@ -1,0 +1,149 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Gustav Tonér",
+    "label": "Fullstack-utvecklare med DevSecOps/Platform Engineering-fokus",
+    "image": "https://avatars.githubusercontent.com/u/529614?v=4",
+    "email": "gustav.toner@mail.com",
+    "phone": "+46733245318",
+    "url": "https://www.gazab.se",
+    "summary": "Richard hails from Tulsa. He has earned degrees from the University of Oklahoma and Stanford. (Go Sooners and Cardinal!) Before starting Pied Piper, he worked for Hooli as a part time software developer. While his work focuses on applied information theory, mostly optimizing lossless compression schema of both the length-limited and adaptive variants, his non-work interests range widely, everything from quantum computing to chaos theory. He could tell you about it, but THAT would NOT be a “length-limited” conversation!",
+    "location": {
+      "city": "Jönköping",
+      "countryCode": "SE"
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "gazab",
+        "url": "https://www.github.com/gazab"
+      },
+      {
+        "network": "BlueSky",
+        "username": "gazab.bsky.social",
+        "url": "https://bsky.app/profile/gazab.bsky.social"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Pied Piper",
+      "location": "Palo Alto, CA",
+      "description": "Awesome compression company",
+      "position": "CEO/President",
+      "url": "http://piedpiper.example.com",
+      "startDate": "2013-12-01",
+      "endDate": "2014-12-01",
+      "summary": "Pied Piper is a multi-platform technology based on a proprietary universal compression algorithm that has consistently fielded high Weisman Scores™ that are not merely competitive, but approach the theoretical limit of lossless compression.",
+      "highlights": [
+        "Build an algorithm for artist to detect if their music was violating copy right infringement laws",
+        "Successfully won Techcrunch Disrupt",
+        "Optimized an algorithm that holds the current world record for Weisman Scores"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Linköping Universitet",
+      "url": "https://www.liu.se/",
+      "area": "Datateknik",
+      "studyType": "Master",
+      "startDate": "2005",
+      "endDate": "2010"
+    }
+  ],
+  "awards": [
+    {
+      "title": "Årets medarbetare",
+      "date": "2017-11-01",
+      "awarder": "Consid"
+    }
+  ],
+  "publications": [
+    {
+        "name": "Utveckla: DevOps med Gustav Tonér",
+        "publisher": "Podcasten Utveckla",
+        "releaseDate": "2019-03-25",
+        "url": "https://open.spotify.com/episode/2vTYiWXengbcxWVFzM9BQ6"
+    },
+    {
+        "name": "WE ARE TECH: Linnea Karlsson & Gustav Tonér",
+        "publisher": "Consid",
+        "releaseDate": "2019-09-16",
+        "url": "https://www.youtube.com/watch?v=bE36A0EZ1Yc"
+    },
+    {
+        "name": "Utveckla: .NET 5 & Docker Containers",
+        "publisher": "Podcasten Utveckla",
+        "releaseDate": "2021-03-21",
+        "url": "https://open.spotify.com/episode/25NoehcgnuBvRFxGzqe2gQ"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Web Development",
+      "level": "Master",
+      "keywords": [
+        "HTML",
+        "CSS",
+        "Javascript"
+      ]
+    },
+    {
+      "name": "Compression",
+      "level": "Master",
+      "keywords": [
+        "Mpeg",
+        "MP4",
+        "GIF"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Svenska",
+      "fluency": "Modersmål"
+    },
+    {
+      "language": "Engelska",
+      "fluency": "Flytande"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Wildlife",
+      "keywords": [
+        "Ferrets",
+        "Unicorns"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Miss Direction",
+      "description": "A mapping engine that misguides you",
+      "highlights": [
+        "Won award at AIHacks 2016",
+        "Built by all women team of newbie programmers",
+        "Using modern technologies such as GoogleMaps, Chrome Extension and Javascript"
+      ],
+      "keywords": [
+        "GoogleMaps",
+        "Chrome Extension",
+        "Javascript"
+      ],
+      "startDate": "2016-08-24",
+      "endDate": "2016-08-24",
+      "url": "http://missdirection.example.com",
+      "roles": [
+        "Team lead",
+        "Designer"
+      ],
+      "entity": "Smoogle",
+      "type": "application"
+    }
+  ],
+  "meta": {
+    "theme": "jsonresume-theme-even"
+  }
+}
