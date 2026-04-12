@@ -14,6 +14,11 @@
     },
     "profiles": [
       {
+        "network": "PDF",
+        "username": "CV: Den här sidan som fil",
+        "url": "https://www.gazab.se/cv.pdf"
+      },
+      {
         "network": "GitHub",
         "username": "gazab",
         "url": "https://www.github.com/gazab"
@@ -100,22 +105,22 @@
   ],
   "publications": [
     {
-        "name": "Utveckla: DevOps med Gustav Tonér",
-        "publisher": "Podcasten Utveckla",
-        "releaseDate": "2019-03-25",
-        "url": "https://open.spotify.com/episode/2vTYiWXengbcxWVFzM9BQ6"
+      "name": "Utveckla: DevOps med Gustav Tonér",
+      "publisher": "Podcasten Utveckla",
+      "releaseDate": "2019-03-25",
+      "url": "https://open.spotify.com/episode/2vTYiWXengbcxWVFzM9BQ6"
     },
     {
-        "name": "WE ARE TECH: Linnea Karlsson & Gustav Tonér",
-        "publisher": "Consid",
-        "releaseDate": "2019-09-16",
-        "url": "https://www.youtube.com/watch?v=bE36A0EZ1Yc"
+      "name": "WE ARE TECH: Linnea Karlsson & Gustav Tonér",
+      "publisher": "Consid",
+      "releaseDate": "2019-09-16",
+      "url": "https://www.youtube.com/watch?v=bE36A0EZ1Yc"
     },
     {
-        "name": "Utveckla: .NET 5 & Docker Containers",
-        "publisher": "Podcasten Utveckla",
-        "releaseDate": "2021-03-21",
-        "url": "https://open.spotify.com/episode/25NoehcgnuBvRFxGzqe2gQ"
+      "name": "Utveckla: .NET 5 & Docker Containers",
+      "publisher": "Podcasten Utveckla",
+      "releaseDate": "2021-03-21",
+      "url": "https://open.spotify.com/episode/25NoehcgnuBvRFxGzqe2gQ"
     }
   ],
   "skills": [
@@ -143,7 +148,6 @@
         "S3-kompatibel objektlagring",
         "MSSQL",
         "Redis"
-
       ]
     },
     {
@@ -159,7 +163,6 @@
         "GitHub Actions",
         "Trivy",
         "Dependabot"
-
       ]
     },
     {
@@ -206,13 +209,15 @@
     }
   ],
   "interests": [
-    { "name": "Resor",
+    {
+      "name": "Resor",
       "keywords": [
         "Vanlife",
         "Hikes"
       ]
     },
-    { "name": "Löpning"
+    {
+      "name": "Löpning"
     },
     {
       "name": "Gaming"
@@ -220,7 +225,7 @@
     {
       "name": "Teknologi",
       "keywords": [
-        "Nörd"
+        "Allmän nörd"
       ]
     },
     {
@@ -234,6 +239,52 @@
   ],
   "projects": [
     {
+      "name": "Sveriges Radio - 'Intern molnplattform'",
+      "description": "Utveckling av en sk intern molnplattform baserad på Kubernetes. Plattformen används som primär utveckling- och driftmiljö både för externt tillgängliga tjänster (tex www.sverigesradio.se), interna tjänster och även uppträning av AI-modeller. Self-service via GitOps-flöden och verktyg som ArgoCD och Kargo. Säker hantering av hemligheter via Hashicorp Vault och External Secrets Operator. Övervakning och logghantering med Prometheus och LGTM-stacken mha OpenTelemetry. Mallar via och integrationer med Sveriges Radios utvecklarportal.",
+      "keywords": [
+        "Kubernetes",
+        "GitOps",
+        "ArgoCD",
+        "Kargo",
+        "Hashicorp Vault",
+        "External Secrets Operator",
+        "LGTM-stack",
+        "Prometheus",
+        "Grafana",
+        "OpenTelemetry",
+        "Cilium",
+        "Kyverno",
+        "Terraform",
+        "Harbor",
+        "YAML, so much YAML"
+      ],
+      "startDate": "2021-08-16",
+      "roles": [
+        "Platform Engineer",
+        "Arkitekt",
+        "Fullstack-utvecklare",
+        "YAML Engineer"
+      ]
+    },
+    {
+      "name": "Sveriges Radio - Utvecklarportal",
+      "description": "Utveckling av en intern utvecklarportal baserad på Spotifys open source-projekt Backstage. Portalen innehåller bland annat utvecklarriktad dokumentation, verktyg och mallar för att underlätta och effektivisera utveckling och drift av tjänster i Sveriges Radios interna Kubernetes-baserade plattform.",
+      "keywords": [
+        "Backstage",
+        "React.js",
+        "Node.js",
+        "Platform Engineering",
+        "DX - Developer Experience",
+        "Developer Experience",
+        "Kubernetes"
+      ],
+      "startDate": "2021-08-16",
+      "roles": [
+        "Arkitekt",
+        "Fullstack-utvecklare"
+      ]
+    },
+    {
       "name": "Human & Heart",
       "description": "Arkitekt och huvudutvecklare av en visselblåsartjänst. Frontendutveckling i React.js och Next.js med TypeScript. API-utveckling i C#. Drift i privat europeisk molntjänst med Kubernetes.",
       "keywords": [
@@ -244,8 +295,8 @@
         "Kubernetes",
         "Public key-kryptografi"
       ],
-      "startDate": "2021",
-      "endDate": "2021",
+      "startDate": "2021-01-01",
+      "endDate": "2021-08-16",
       "url": "https://www.humanheart.se/tjanster/saker-visselblasartjanst",
       "roles": [
         "Arkitekt",
