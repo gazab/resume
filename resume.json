@@ -215,34 +215,18 @@
   "projects": [
     {
       "name": "SVP Worldwide",
-      "description": "Ledande teknisk arkitekt, molnarkitekt samt fullstack-utvecklare i ett team som utvecklade en tjänst för att smarta uppkopplade symaskiner ska kunna synka och lagra filer, till exempel broderier, på en molntjänst. API-utveckling skedde i .NET Core och frontend-utveckling skedde med Vue.js och TypeScript. En kombination av tjänster hos Amazon Web Services användes för att drifta test- och produktionsmiljöer, övervakning, logghantering med mera. Automatiska regressionstester i form av API-tester i Postman samt Bitbucket Pipelines användes för att knyta samman allt.",
+      "description": "Arkitekt, molnarkitekt samt fullstack-utvecklare i ett team som utvecklade en tjänst för att smarta uppkopplade symaskiner ska kunna synka och lagra filer, till exempel broderier, på en molntjänst. API-utveckling skedde i .NET Core och frontend-utveckling skedde med Vue.js och TypeScript. En kombination av tjänster hos Amazon Web Services användes för att drifta test- och produktionsmiljöer, övervakning, logghantering med mera. Automatiska regressionstester i form av API-tester i Postman samt Bitbucket Pipelines användes för att knyta samman allt.",
       "keywords": [
         ".NET Core",
         "TypeScript",
         "Docker",
         "Vue.js",
         "Redis",
-        "Java",
-        "Python",
         "API-design",
-        "Agile",
-        "Scrum",
-        "Enhetstester",
         "IoT",
-        "Git",
-        "Bitbucket Pipelines",
-        "Jira",
-        "Postman",
-        "AWS ECS",
-        "AWS ECR",
-        "AWS S3",
-        "AWS IAM",
-        "AWS CloudWatch",
-        "AWS ELB",
-        "AWS Lambda",
-        "AWS RDS",
-        "AWS CloudFront",
-        "AWS Secrets Manager"
+        "AWS",
+        "Containers",
+        "Bitbucket Pipelines"
       ],
       "startDate": "2020",
       "roles": [
