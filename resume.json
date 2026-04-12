@@ -32,7 +32,11 @@
       "position": "Utvecklare och arkitekt inom DevSecOps och Platform Engineering",
       "url": "https://www.sverigesradio.se",
       "startDate": "2021-08-16",
-      "summary": "Sveriges Radio är Sveriges public service-radiobolag som producerar och sänder radio- och poddinnehåll i hela landet."
+      "highlights": [
+        "Platform Engineering - Införande och utveckling av en intern Kubernetes-baserad plattform för modern GitOps-fokuserad applikationsutveckling och drift",
+        "Developer Experience - Införande och utveckling av en utvecklarportal baserad på Spotifys open source-projekt Backstage",
+        "Drift och utveckling av interna utvecklingsverktyg och pipelines för CI/CD, kodkvalitet, säkerhetsscanning, övervakning och logghantering"
+      ]
     },
     {
       "name": "Consid AB",
@@ -42,7 +46,12 @@
       "url": "https://www.consid.se",
       "startDate": "2015-01-01",
       "endDate": "2021-08-16",
-      "summary": "Consid är ett IT-konsultbolag som erbjuder tjänster inom systemutveckling, IT-infrastruktur och digital transformation"
+      "highlights": [
+        "IT-konsult med fokus webbutveckling",
+        "Uppdrag inom både privat och offentlig sektor",
+        "Både inhouse- och resursprojekt",
+        "Ansvarig för gemensamma byggservrar och deployverktyg"
+      ]
     },
     {
       "name": "HOW Solutions",
@@ -52,7 +61,11 @@
       "url": "https://www.mynewsdesk.com/se/consid-ab/pressreleases/consid-foervaervar-how-solutions-och-etablerar-sig-i-linkoeping-1123411",
       "startDate": "2011-11-01",
       "endDate": "2015-01-01",
-      "summary": "HOW Solutions var ett IT-konsultbolag som erbjöd tjänster inom systemutveckling och IT-infrastruktur. Företaget köptes upp av Consid 2015."
+      "highlights": [
+        "IT-konsult med fokus app- och webbutveckling",
+        "Uppdrag inom både privat och offentlig sektor",
+        "Införde och utvecklade CI/CD-kedjor för automatiska byggen och leveranser"
+      ]
     },
     {
       "name": "Sectra",
@@ -62,11 +75,10 @@
       "url": "https://www.sectra.se",
       "startDate": "2008-01-01",
       "endDate": "2011-01-01",
-      "summary": "Sectra är ett medicinteknikföretag som utvecklar system för bilddiagnostik, IT-säkerhet och kommunikation.",
       "highlights": [
-        "Extrajobb under studietiden",
         "Bearbeting och import av CAD-ritningar av ortopediska implantat",
-        "Testning av Sectras mjukvara för att hantera dessa ritningar"
+        "Testning av Sectras mjukvara för att hantera dessa ritningar",
+        "Extrajobb under studietiden"
       ]
     }
   ],
@@ -168,6 +180,7 @@
     {
       "name": "Övrigt",
       "keywords": [
+        "DX - Developer Experience",
         "Agile",
         "Scrum",
         "Enhetstester",
@@ -176,7 +189,9 @@
         "GitHub",
         "Bitbucket",
         "Azure DevOps",
-        "Jira"
+        "Jira",
+        "GitHub Copilot",
+        "MCP"
       ]
     }
   ],
