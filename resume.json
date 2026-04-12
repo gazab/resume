@@ -7,7 +7,7 @@
     "email": "gustav.toner@mail.com",
     "phone": "+46733245318",
     "url": "https://www.gazab.se",
-    "summary": "Gustav är en engagerad och evigt kunskapstörstande utvecklare med en förkärlek till modern applikationsutveckling enligt de senaste principerna och verktygen. Han lever och lär agil produktutveckling och tar sig gärna an alla utmaningar, oavsett programmeringsspråk eller om de sorteras in som frontend, backend eller drift. Han är en förespråkare av DX, Developer Experience, och ser modern utveckling med autonoma tvärfunktionella team där Cloud Native- och DevSecOps-tänk är i fokus som perfekt grogrund för att snabbt innovera, lösa problem med kod och leverera värde. Får Gustav själv välja så bygger han API:er i Go, frontend-applikationer med React + TypeScript, CI/CD-processer med GitHub Actions och hostar allt i valfritt moln via tjänster för statiska sidor och containers (om rimligt, gärna mha Kubernetes). Allt hanterat mha GitOps-flöden och Infrastructure as Code. När han inte kodar så gillar han att resa runt i världen med sin sambo, springa på nya stigar i skogen, läsa sci-fi/fantasy, dricka rolig öl och jaga achievements i spel.",
+    "summary": "Gustav är en engagerad och evigt kunskapstörstande utvecklare med en förkärlek till modern applikationsutveckling enligt de senaste principerna och verktygen. Han lever och lär agil produktutveckling och tar sig gärna an alla utmaningar, oavsett programmeringsspråk eller om de sorteras in som frontend, backend eller drift.\n\n Han är en förespråkare av DX, Developer Experience, och ser modern utveckling med autonoma tvärfunktionella team där Cloud Native- och DevSecOps-tänk är i fokus som perfekt grogrund för att snabbt innovera, lösa problem med kod och leverera värde.\n\n Får Gustav själv välja så bygger han API:er i Go, frontend-applikationer med React + TypeScript, CI/CD-processer med GitHub Actions och hostar allt i valfritt moln via tjänster för statiska sidor och containers (om rimligt, gärna mha Kubernetes). Allt hanterat mha GitOps-flöden och Infrastructure as Code.\n\n När han inte kodar så gillar han att resa runt i världen med sin sambo, springa på nya stigar i skogen, läsa sci-fi/fantasy, dricka rolig öl och jaga achievements i spel.",
     "location": {
       "city": "Jönköping",
       "countryCode": "SE"
@@ -234,7 +234,7 @@
   "projects": [
     {
       "name": "Sveriges Radio - 'Intern molnplattform'",
-      "description": "Utveckling av en sk intern molnplattform baserad på Kubernetes. Plattformen används som primär utveckling- och driftmiljö både för externt tillgängliga tjänster (tex www.sverigesradio.se), interna tjänster och även uppträning av AI-modeller. Self-service via GitOps-flöden och verktyg som ArgoCD och Kargo. Säker hantering av hemligheter via Hashicorp Vault och External Secrets Operator. Övervakning och logghantering med Prometheus och LGTM-stacken mha OpenTelemetry. Mallar via och integrationer med Sveriges Radios utvecklarportal.",
+      "description": "Utveckling av en sk intern molnplattform baserad på Kubernetes. Plattformen används som primär utveckling- och driftmiljö både för externt tillgängliga tjänster (tex www.sverigesradio.se), interna tjänster och även uppträning av AI-modeller.\n\n Plattformen designades med fokus på self-service via GitOps-flöden och verktyg som ArgoCD och Kargo. Säker hantering av hemligheter via Hashicorp Vault och External Secrets Operator. Övervakning och logghantering med Prometheus och LGTM-stacken mha OpenTelemetry. Mallar via och integrationer med Sveriges Radios utvecklarportal.",
       "keywords": [
         "Kubernetes",
         "GitOps",
@@ -299,7 +299,7 @@
     },
     {
       "name": "SVP Worldwide",
-      "description": "Arkitekt, molnarkitekt samt fullstack-utvecklare i ett team som utvecklade en tjänst för att smarta uppkopplade symaskiner ska kunna synka och lagra filer, till exempel broderier, på en molntjänst. API-utveckling skedde i .NET Core och frontend-utveckling skedde med Vue.js och TypeScript. En kombination av tjänster hos Amazon Web Services användes för att drifta test- och produktionsmiljöer, övervakning, logghantering med mera. Automatiska regressionstester i form av API-tester i Postman samt Bitbucket Pipelines användes för att knyta samman allt.",
+      "description": "Arkitekt, molnarkitekt samt fullstack-utvecklare i ett team som utvecklade en tjänst för att smarta uppkopplade symaskiner ska kunna synka och lagra filer, till exempel broderier, på en molntjänst.\n\n API-utveckling skedde i .NET Core och frontend-utveckling skedde med Vue.js och TypeScript. En kombination av tjänster hos Amazon Web Services användes för att drifta test- och produktionsmiljöer, övervakning, logghantering med mera. Automatiska regressionstester i form av API-tester i Postman samt Bitbucket Pipelines användes för att knyta samman allt.",
       "keywords": [
         ".NET Core",
         "TypeScript",
@@ -322,7 +322,7 @@
     },
     {
       "name": "Domstolsverket",
-      "description": "Ledande teknisk arkitekt och fullstack-utvecklare i ett team som utvecklade den nya versionen av www.domstol.se och Sveriges Domstolars intranät. Deltog i allt från kravarbete till teknisk implementation. Utveckling på backendsidan skedde med CMS-systemet EpiServer och kod skriven i C#. För frontend användes React-komponenter skrivna med TypeScript. Separata sidotjänster skrevs med hjälp av .NET Core. Tungt fokus lades på att arbeta agilt enligt scrum och DevOps-principer. Byggen, leveranser, server-uppsättning, releasenotes-mail, uppskapande av releaser i Jira med mera automatiserades. Automatisk end-to-end-regressionstestning infördes med hjälp av testramverket TestCafe. Miljöer och utvecklingsprocess övervakades med dashboards byggda i Grafana med data från Prometheus och Splunk.",
+      "description": "Ledande teknisk arkitekt och fullstack-utvecklare i ett team som utvecklade den nya versionen av www.domstol.se och Sveriges Domstolars intranät.\n\n Deltog i allt från kravarbete till teknisk implementation. Utveckling på backendsidan skedde med CMS-systemet EpiServer och kod skriven i C#. För frontend användes React-komponenter skrivna med TypeScript. Separata sidotjänster skrevs med hjälp av .NET Core. Tungt fokus lades på att arbeta agilt enligt scrum och DevOps-principer. Byggen, leveranser, server-uppsättning, releasenotes-mail, uppskapande av releaser i Jira med mera automatiserades. Automatisk end-to-end-regressionstestning infördes med hjälp av testramverket TestCafe. Miljöer och utvecklingsprocess övervakades med dashboards byggda i Grafana med data från Prometheus och Splunk.",
       "keywords": [
         "C#",
         "TypeScript",
@@ -350,7 +350,7 @@
     },
     {
       "name": "Linköpings Kommun",
-      "description": "Arbetade som systemarkitekt och huvudutvecklare när Linköping Kommuns nya externa webbplats www.linkoping.se togs fram. Arbetet innehöll allt från kravarbete i form av workshops tillsammans med verksamheten, designskissade, framtagning av teknisk arkitektur till implementering av både frontend- och backendkod. Var även huvudansvarig för att tidigt sätta upp CI/CD-kedjor för att med ett knapptryck automatiskt kunna leverera nya versioner hela vägen till produktion.",
+      "description": "Arbetade som systemarkitekt och huvudutvecklare när Linköping Kommuns nya externa webbplats www.linkoping.se togs fram.\n\n Arbetet innehöll allt från kravarbete i form av workshops tillsammans med verksamheten, designskissade, framtagning av teknisk arkitektur till implementering av både frontend- och backendkod. Var även huvudansvarig för att tidigt sätta upp CI/CD-kedjor för att med ett knapptryck automatiskt kunna leverera nya versioner hela vägen till produktion.",
       "keywords": [
         "C#",
         "EPiServer CMS",
