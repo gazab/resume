@@ -27,7 +27,9 @@ jobs:
         run: mkdir -p dist
 
       - name: Build resume
-        run: npm run render
+        run: |
+          npm run render
+          npm run gen-pdf
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3 

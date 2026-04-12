@@ -1,6 +1,7 @@
 {
   "scripts": {
-    "render": "resumed render -o dist/index.html"
+    "render": "resumed render -o dist/index.html",
+    "gen-pdf": "resumed export -o dist/cv.pdf"  
   },
   "dependencies": {
     "jsonresume-theme-even": "^0.26.1",
