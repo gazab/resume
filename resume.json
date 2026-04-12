@@ -121,8 +121,10 @@
         "API-design",
         "OpenAPI",
         "PostgreSQL",
+        "S3-kompatibel objektlagring",
         "MSSQL",
         "Redis"
+
       ]
     },
     {
@@ -130,6 +132,7 @@
       "keywords": [
         "Kubernetes",
         "Containers",
+        "GitOps",
         "Azure",
         "AWS",
         "GCP",
@@ -144,6 +147,7 @@
       "name": "Platform Engineering",
       "keywords": [
         "Kubernetes",
+        "Backstage",
         "ArgoCD",
         "Kargo",
         "Hashicorp Vault",
@@ -167,11 +171,29 @@
     }
   ],
   "interests": [
-    {
-      "name": "Wildlife",
+    { "name": "Resor",
       "keywords": [
-        "Ferrets",
-        "Unicorns"
+        "Vanlife",
+        "Hikes"
+      ]
+    },
+    { "name": "Löpning"
+    },
+    {
+      "name": "Gaming"
+    },
+    {
+      "name": "Teknologi",
+      "keywords": [
+        "Nörd"
+      ]
+    },
+    {
+      "name": "Läsning",
+      "keywords": [
+        "Sci-fi",
+        "Fantasy",
+        "Filosofi"
       ]
     }
   ],
