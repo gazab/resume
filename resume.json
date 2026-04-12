@@ -7,7 +7,7 @@
     "email": "gustav.toner@mail.com",
     "phone": "+46733245318",
     "url": "https://www.gazab.se",
-    "summary": "Richard hails from Tulsa. He has earned degrees from the University of Oklahoma and Stanford. (Go Sooners and Cardinal!) Before starting Pied Piper, he worked for Hooli as a part time software developer. While his work focuses on applied information theory, mostly optimizing lossless compression schema of both the length-limited and adaptive variants, his non-work interests range widely, everything from quantum computing to chaos theory. He could tell you about it, but THAT would NOT be a “length-limited” conversation!",
+    "summary": "Gustav är en engagerad och evigt kunskapstörstande utvecklare med en förkärlek till modern applikationsutveckling enligt de senaste principerna och verktygen. Han lever och lär agil produktutveckling och tar sig gärna an alla utmaningar, oavsett programmeringsspråk eller om de sorteras in som frontend, backend eller drift. Han är en förespråkare av DX, Developer Experience, och ser modern utveckling med autonoma tvärfunktionella team där Cloud Native- och DevSecOps-tänk är i fokus som perfekt grogrund för att snabbt innovera, lösa problem med kod och leverera värde. Får Gustav själv välja så bygger han API:er i Go, frontend-applikationer med React + TypeScript, CI/CD-processer med GitHub Actions och hostar allt i valfritt moln via tjänster för statiska sidor och containers (om rimligt, gärna mha Kubernetes). Allt hanterat mha GitOps-flöden och Infrastructure as Code. När han inte kodar så gillar han att resa, läsa, dricka rolig öl och spela spel av alla de slag.",
     "location": {
       "city": "Jönköping",
       "countryCode": "SE"
