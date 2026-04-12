@@ -108,7 +108,9 @@
         "React",
         "Next.js",
         "TypeScript",
-        "Tailwind CSS"
+        "Tailwind CSS",
+        "Designsystem",
+        "Storybook"
       ]
     },
     {
@@ -128,7 +130,7 @@
       ]
     },
     {
-      "name": "Cloud Native & DevOps",
+      "name": "Cloud Native & DevSecOps",
       "keywords": [
         "Kubernetes",
         "Containers",
@@ -138,9 +140,9 @@
         "GCP",
         "Terraform",
         "GitHub Actions",
-        "Bitbucket Pipelines",
-        "Azure DevOps",
-        "Octopus Deploy"
+        "Trivy",
+        "Dependabot"
+
       ]
     },
     {
@@ -157,8 +159,21 @@
         "OpenTelemetry",
         "LGTM-stack"
       ]
+    },
+    {
+      "name": "Övrigt",
+      "keywords": [
+        "Agile",
+        "Scrum",
+        "Enhetstester",
+        "CI/CD",
+        "Git",
+        "GitHub",
+        "Bitbucket",
+        "Azure DevOps",
+        "Jira"
+      ]
     }
-
   ],
   "languages": [
     {
@@ -239,19 +254,13 @@
     },
     {
       "name": "Domstolsverket",
-      "description": "Ledande teknisk arkitekt och fullstack-utvecklare i ett team som från första kodrad utvecklade den nya versionen av www.domstol.se och Sveriges Domstolars intranät. Deltog i allt från kravarbete till teknisk implementation på alla plan. Utveckling på backendsidan skedde med CMS-systemet EpiServer och kod skriven i C#. För frontend användes React-komponenter skrivna med TypeScript. Separata sidotjänster skrevs med hjälp av .NET Core. Tungt fokus lades på att arbeta agilt enligt scrum och DevOps-principer. Byggen, leveranser, server-uppsättning, releasenotes-mail, uppskapande av releaser i Jira med mera automatiserades. Automatisk end-to-end-regressionstestning infördes med hjälp av testramverket TestCafe. Miljöer och utvecklingsprocess övervakades med dashboards byggda i Grafana med data från Prometheus och Splunk.",
+      "description": "Ledande teknisk arkitekt och fullstack-utvecklare i ett team som utvecklade den nya versionen av www.domstol.se och Sveriges Domstolars intranät. Deltog i allt från kravarbete till teknisk implementation. Utveckling på backendsidan skedde med CMS-systemet EpiServer och kod skriven i C#. För frontend användes React-komponenter skrivna med TypeScript. Separata sidotjänster skrevs med hjälp av .NET Core. Tungt fokus lades på att arbeta agilt enligt scrum och DevOps-principer. Byggen, leveranser, server-uppsättning, releasenotes-mail, uppskapande av releaser i Jira med mera automatiserades. Automatisk end-to-end-regressionstestning infördes med hjälp av testramverket TestCafe. Miljöer och utvecklingsprocess övervakades med dashboards byggda i Grafana med data från Prometheus och Splunk.",
       "keywords": [
-        ".NET",
-        ".NET Core",
+        "C#",
         "TypeScript",
         "React.js",
         "EPiServer CMS",
         "API-design",
-        "ImageVault",
-        "Agile",
-        "Scrum",
-        "Enhetstester",
-        "Git",
         "Azure DevOps",
         "Octopus Deploy",
         "Prometheus",
@@ -272,9 +281,9 @@
     },
     {
       "name": "Linköpings Kommun",
-      "description": "Arbetade som systemarkitekt och huvudutvecklare från dag 1 av arbetet när Linköping Kommuns nya externa webbplats www.linkoping.se togs fram. Arbetet innehöll allt från kravarbete i form av workshops tillsammans med verksamheten, designskissade, framtagning av teknisk arkitektur till implementering av både frontend- och backendkod. Var även huvudansvarig för att tidigt sätta upp CI/CD-kedjor för att med ett knapptryck automatiskt kunna leverera nya versioner hela vägen till produktion, trots att en hel driftavdelning stretade emot.",
+      "description": "Arbetade som systemarkitekt och huvudutvecklare när Linköping Kommuns nya externa webbplats www.linkoping.se togs fram. Arbetet innehöll allt från kravarbete i form av workshops tillsammans med verksamheten, designskissade, framtagning av teknisk arkitektur till implementering av både frontend- och backendkod. Var även huvudansvarig för att tidigt sätta upp CI/CD-kedjor för att med ett knapptryck automatiskt kunna leverera nya versioner hela vägen till produktion.",
       "keywords": [
-        ".NET",
+        "C#",
         "EPiServer CMS",
         "ImageVault",
         "JavaScript",
