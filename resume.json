@@ -234,6 +234,25 @@
   ],
   "projects": [
     {
+      "name": "Human & Heart",
+      "description": "Arkitekt och huvudutvecklare av en visselblåsartjänst. Frontendutveckling i React.js och Next.js med TypeScript. API-utveckling i C#. Drift i privat europeisk molntjänst med Kubernetes.",
+      "keywords": [
+        "C#",
+        "React.js",
+        "Next.js",
+        "TypeScript",
+        "Kubernetes",
+        "Public key-kryptografi"
+      ],
+      "startDate": "2021",
+      "endDate": "2021",
+      "url": "https://www.humanheart.se/tjanster/saker-visselblasartjanst",
+      "roles": [
+        "Arkitekt",
+        "Fullstack-utvecklare"
+      ]
+    },
+    {
       "name": "SVP Worldwide",
       "description": "Arkitekt, molnarkitekt samt fullstack-utvecklare i ett team som utvecklade en tjänst för att smarta uppkopplade symaskiner ska kunna synka och lagra filer, till exempel broderier, på en molntjänst. API-utveckling skedde i .NET Core och frontend-utveckling skedde med Vue.js och TypeScript. En kombination av tjänster hos Amazon Web Services användes för att drifta test- och produktionsmiljöer, övervakning, logghantering med mera. Automatiska regressionstester i form av API-tester i Postman samt Bitbucket Pipelines användes för att knyta samman allt.",
       "keywords": [
@@ -250,11 +269,11 @@
       ],
       "startDate": "2020",
       "roles": [
-        "Systemutvecklare",
-        "Systemarkitekt",
-        "DevOps-arkitekt",
+        "Fullstack-utvecklare",
+        "Arkitekt",
         "Molnarkitekt"
-      ]
+      ],
+      "url": "https://www.svpworldwide.com"
     },
     {
       "name": "Domstolsverket",
@@ -276,12 +295,13 @@
       "startDate": "2016",
       "endDate": "2020",
       "roles": [
-        "Systemutvecklare",
-        "Systemarkitekt",
+        "Fullstack-utvecklare",
+        "Arkitekt",
         "DevOps-arkitekt",
         "Teamledare",
         "Scrum Master"
-      ]
+      ],
+      "url": "https://www.domstol.se"
     },
     {
       "name": "Linköpings Kommun",
@@ -304,8 +324,8 @@
       "startDate": "2013",
       "endDate": "2016",
       "roles": [
-        "Systemutvecklare",
-        "Systemarkitekt",
+        "Fullstack-utvecklare",
+        "Arkitekt",
         "DevOps-arkitekt"
       ]
     },
@@ -325,8 +345,8 @@
       "startDate": "2013",
       "endDate": "2013",
       "roles": [
-        "Systemutvecklare",
-        "Systemarkitekt"
+        "Fullstack-utvecklare",
+        "Arkitekt"
       ]
     },
     {
@@ -340,8 +360,8 @@
       "startDate": "2012",
       "endDate": "2012",
       "roles": [
-        "Systemutvecklare",
-        "Systemarkitekt"
+        "Backend-utvecklare",
+        "Arkitekt"
       ]
     },
     {
@@ -354,8 +374,9 @@
       "startDate": "2012",
       "endDate": "2012",
       "roles": [
-        "Systemutvecklare",
-        "Systemarkitekt"
+        "App-utvecklare",
+        "Fullstack-utvecklare",
+        "Arkitekt"
       ]
     },
     {
@@ -372,8 +393,8 @@
       "startDate": "2011",
       "endDate": "2012",
       "roles": [
-        "Systemutvecklare",
-        "Systemarkitekt",
+        "Android-utvecklare",
+        "Arkitekt",
         "Designer"
       ]
     }
