@@ -261,8 +261,8 @@
       ]
     },
     {
-      "name": "Sveriges Radio - Utvecklarportal",
-      "description": "Utveckling av en intern utvecklarportal baserad på Spotifys open source-projekt Backstage. Portalen innehåller bland annat utvecklarriktad dokumentation, verktyg och mallar för att underlätta och effektivisera utveckling och drift av tjänster i Sveriges Radios interna Kubernetes-baserade plattform.",
+      "name": "Sveriges Radio - DX och Utvecklarportal",
+      "description": "Medlem i team ansvarigt för bland annat Developer Experience på Sveriges Radio. Utveckling av en intern utvecklarportal baserad på Spotifys open source-projekt Backstage. Portalen innehåller bland annat utvecklarriktad dokumentation, verktyg och mallar för att underlätta och effektivisera utveckling och drift av tjänster i Sveriges Radios interna Kubernetes-baserade plattform.",
       "keywords": [
         "Backstage",
         "React.js",
