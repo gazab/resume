@@ -1,10 +1,11 @@
 {
   "scripts": {
     "render": "resumed render -o dist/index.html",
-    "gen-pdf": "resumed export -o dist/cv.pdf"  
+    "gen-pdf": "resumed export -o dist/cv.pdf"
   },
   "dependencies": {
     "jsonresume-theme-even": "^0.26.1",
+    "puppeteer": "^24.40.0",
     "resumed": "^6.1.0"
   }
 }
